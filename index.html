@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rakia Guefrachi | Software Engineer</title>
+
+    <meta name="description"
+          content="Portfolio of Rakia Guefrachi, Software Engineer and Full-Stack Developer.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="layout-sidebar">
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+    </button>
+
+    <div class="page-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="profile">
+                <div class="profile-avatar">RG</div>
+
+                <h1>Rakia Guefrachi</h1>
+
+                <p data-i18n="role">Software Engineer</p>
+            </div>
+
+            <nav class="site-nav">
+                <a href="#home" class="nav-link active" data-i18n="nav_home">Home</a>
+                <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a>
+                <a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a>
+                <a href="#education" class="nav-link" data-i18n="nav_education">Education</a>
+                <a href="#projects" class="nav-link" data-i18n="nav_projects">Projects</a>
+                <a href="#activities" class="nav-link" data-i18n="nav_activities">Activities</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="https://www.linkedin.com/in/guefrachi-rakia-4b0b69175/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+                <a href="mailto:rakia.guefrachiii@gmail.com">Email ↗</a>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- LANGUAGE SWITCH -->
+            <div class="top-actions">
+                <button id="languageToggle" class="language-btn">FR</button>
+            </div>
+
+            <!-- HOME -->
+            <section id="home" class="hero section">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow" data-i18n="hero_eyebrow">
+                        SOFTWARE ENGINEER
+                    </span>
+
+                    <h2>
+                        <span data-i18n="hero_hello">Hello, I'm</span>
+                        <strong>Rakia Guefrachi.</strong>
+                    </h2>
+
+                    <h3 data-i18n="hero_title">
+                        Full-Stack Developer
+                    </h3>
+
+                    <p data-i18n="hero_description">
+                        I design and develop modern web applications by combining
+                        clean code, creative thinking and user-focused solutions.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary"
+                           data-i18n="hero_projects">
+                            Explore projects
+                        </a>
+
+                        <a href="assets/cv/Rakia_Guefrachi_CV.pdf"
+                           class="btn btn-outline"
+                           download
+                           data-i18n="hero_cv">
+                            Download CV
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <span class="visual-symbol">&lt;/&gt;</span>
+                        <span class="visual-caption">BUILD · CREATE · INNOVATE</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about" class="section">
+
+                <div class="section-heading">
+                    <span class="eyebrow">01 / ABOUT</span>
+                    <h2 data-i18n="about_title">About me</h2>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-text">
+                        <p data-i18n="about_p1">
+                            I am a Software Engineer passionate about web development,
+                            technology and digital innovation.
+                        </p>
+
+                        <p data-i18n="about_p2">
+                            I enjoy building practical applications, solving technical
+                            problems and continuously improving my development skills.
+                            My experience includes frontend and backend development
+                            through academic and professional projects.
+                        </p>
+
+                        <p data-i18n="about_p3">
+                            I am interested in opportunities where I can contribute
+                            to meaningful projects and grow as a developer.
+                        </p>
+                    </div>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span data-i18n="info_location">Location</span>
+                            <strong>Tunisia</strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span data-i18n="info_email">Email</span>
+                            <strong>rakia.guefrachiii@gmail.com</strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span data-i18n="info_field">Specialization</span>
+                            <strong data-i18n="info_specialty">Software Engineering</strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span data-i18n="info_status">Status</span>
+                            <strong data-i18n="info_available">Open to opportunities</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills" class="section">
+
+                <div class="section-heading">
+                    <span class="eyebrow">02 / EXPERTISE</span>
+                    <h2 data-i18n="skills_title">Technical skills</h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">FE</div>
+                        <h3 data-i18n="skill_frontend">Frontend Development</h3>
+                        <p>HTML · CSS · JavaScript · React.js</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">BE</div>
+                        <h3 data-i18n="skill_backend">Backend Development</h3>
+                        <p>Java · Spring Boot · Node.js · Express.js · Symfony</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">DB</div>
+                        <h3 data-i18n="skill_database">Databases</h3>
+                        <p>PostgreSQL · MongoDB · SQL</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">TO</div>
+                        <h3 data-i18n="skill_tools">Tools & Technologies</h3>
+                        <p>Git · GitHub · Linux · Docker · Microsoft Azure</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- EXPERIENCE -->
+            <section id="experience" class="section">
+
+                <div class="section-heading">
+                    <span class="eyebrow">03 / JOURNEY</span>
+                    <h2 data-i18n="experience_title">Professional experience</h2>
+                </div>
+
+                <div class="timeline">
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">April 2026 – July 2026</span>
+                        <h3>ESSAT Gabès</h3>
+                        <h4 data-i18n="exp_essat_role">Final-Year Project Internship – MediSmart</h4>
+                        <p data-i18n="exp_essat_description">
+                            Development of MediSmart, an AI-assisted medical triage web application.
+                            Integration of an AI solution using Ollama to analyze patient symptoms
+                            and generate suggestions about possible pathologies, complementary
+                            examinations and patient priority. Development of the backend and
+                            frontend, with doctor validation and modification of AI-generated suggestions.
+                        </p>
+                        <div class="tags">
+                            <span>Java</span><span>Spring Boot</span><span>React.js</span>
+                            <span>PostgreSQL</span><span>Ollama</span><span>LLM</span><span>REST API</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">July 2025 – August 2025</span>
+
+                        <h3>LumaCIL-IT</h3>
+
+                        <h4 data-i18n="exp1_role">
+                            Web Development Engineering Intern
+                        </h4>
+
+                        <p data-i18n="exp1_description">
+                            Contributed to the development of a web application
+                            dedicated to wedding dresses and accessories.
+                            Worked on the backend using Node.js and Express,
+                            MongoDB for data management and React.js for the frontend.
+                        </p>
+
+                        <div class="tags">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">February 2021 – June 2021</span>
+                        <h3>ISET Gabès</h3>
+                        <h4 data-i18n="exp_colis_role">Final-Year Project – Colis-Tunisie</h4>
+                        <p data-i18n="exp_colis_description">
+                            Full-stack development of a platform connecting parcel senders and
+                            transport providers. Backend developed with Symfony and creation of
+                            an intuitive user interface facilitating connections between users.
+                            Project carried out in a team of two, following software development
+                            best practices.
+                        </p>
+                        <div class="tags">
+                            <span>Symfony</span><span>PHP</span><span>HTML</span>
+                            <span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">January 2020</span>
+
+                        <h3>Tunisie Telecom</h3>
+
+                        <h4 data-i18n="exp2_role">
+                            Digital Transmission & Radio Internship
+                        </h4>
+
+                        <p data-i18n="exp2_description">
+                            Discovered telecommunications networks, GSM,
+                            PDH/SDH transmission technologies, optical fiber,
+                            copper networks and IP MSAN documentation.
+                        </p>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">January 2018</span>
+
+                        <h3>Tunisie Telecom</h3>
+
+                        <h4 data-i18n="exp3_role">
+                            CCL Internship
+                        </h4>
+
+                        <p data-i18n="exp3_description">
+                            Learned about telecommunications network architecture,
+                            technical troubleshooting and safety procedures.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education" class="section">
+
+                <div class="section-heading">
+                    <span class="eyebrow">04 / EDUCATION</span>
+                    <h2 data-i18n="education_title">Education</h2>
+                </div>
+
+                <div class="education-grid">
+
+                    <article class="education-card">
+                        <span class="timeline-date">2023 – 2026</span>
+                        <h3 data-i18n="edu1_title">
+                            Engineering Cycle in Software Engineering
+                        </h3>
+                        <p>ESSAT Gabès</p>
+                    </article>
+
+                    <article class="education-card">
+                        <span class="timeline-date">2017 – 2021</span>
+                        <h3 data-i18n="edu2_title">
+                            Applied Licence in STIC – Network Security
+                        </h3>
+                        <p>ISET Gabès</p>
+                    </article>
+
+                    <article class="education-card">
+                        <span class="timeline-date">2016 – 2017</span>
+                        <h3 data-i18n="edu3_title">
+                            Baccalaureate in Computer Science
+                        </h3>
+                        <p>Lycée Privé Ibn Sina, Gabès</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+          <!-- PROJECTS -->
+<section id="projects" class="section">
+
+    <div class="section-heading">
+        <span class="eyebrow">05 / SELECTED WORK</span>
+        <h2 data-i18n="projects_title">Featured projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- MediSmart -->
+        <article class="project-card project-featured">
+
+            <div class="project-visual">
+                <img src="assets/img/medismart.png"
+                     alt="">
+            </div>
+
+            <div class="project-content">
+                <span class="project-type" data-i18n="project_academic">
+                    Academic project
+                </span>
+
+                <h3>MediSmart</h3>
+
+                <p data-i18n="project1_description">
+                    An AI-assisted medical triage web application that analyzes
+                    patient symptoms and suggests a priority level, possible
+                    pathologies and complementary examinations. Doctors can
+                    review, validate or modify the AI-generated suggestions.
+                </p>
+
+                <div class="tags">
+                    <span>Spring Boot</span>
+                    <span>React</span>
+                    <span>PostgreSQL</span>
+                    <span>AI</span>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Wedding Dresses Platform -->
+        <article class="project-card">
+
+            <div class="project-visual">
+                <img src="assets/img/wd.png"
+                     alt="Wedding Dresses Platform cover">
+            </div>
+
+            <div class="project-content">
+                <span class="project-type" data-i18n="project_internship">
+                    Internship project
+                </span>
+
+                <h3>Wedding Dresses Platform</h3>
+
+                <p data-i18n="project2_description">
+                    A web application for wedding dresses and
+                    accessories, developed during an engineering internship.
+                </p>
+
+                <div class="tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>MongoDB</span>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Colis-Tunisie -->
+        <article class="project-card">
+
+            <div class="project-visual">
+                <img src="assets/img/Colis.png"
+                     alt="Colis-Tunisie project cover">
+            </div>
+
+            <div class="project-content">
+                <span class="project-type" data-i18n="project_academic">
+                    Academic project
+                </span>
+
+                <h3>Colis-Tunisie</h3>
+
+                <p data-i18n="project3_description">
+                    Full-stack development of a web platform connecting parcel
+                    senders with transport providers. Backend developed with
+                    Symfony and an intuitive interface facilitating connections.
+                    Developed in a team of two, following good development practices.
+                </p>
+
+                <div class="tags">
+                    <span>Symfony</span>
+                    <span>PHP</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+            <!-- ACTIVITIES -->
+            <section id="activities" class="section">
+
+                <div class="section-heading">
+                    <span class="eyebrow">06 / BEYOND CODE</span>
+                    <h2 data-i18n="activities_title">
+                        Certifications & activities
+                    </h2>
+                </div>
+
+                <div class="activities-grid">
+
+                    <article class="activity-card">
+                        <span class="activity-number">01</span>
+                        <h3 data-i18n="activity1_title">
+                            ISET Innovation Awards
+                        </h3>
+                        <p data-i18n="activity1_description">
+                            Third Prize – 2021
+                        </p>
+                    </article>
+
+                    <article class="activity-card">
+                        <span class="activity-number">02</span>
+                        <h3>DRÄXLMAIER 24h Hackathon</h3>
+                        <p data-i18n="activity2_description">
+                            Hackathon participant
+                        </p>
+                    </article>
+
+                    <article class="activity-card">
+                        <span class="activity-number">03</span>
+                        <h3 data-i18n="activity3_title">
+                            Innovation Camp
+                        </h3>
+                        <p data-i18n="activity3_description">
+                            Participation in an innovation and creativity event.
+                        </p>
+                    </article>
+
+                    <article class="activity-card">
+                        <span class="activity-number">04</span>
+                        <h3 data-i18n="activity4_title">
+                            Community involvement
+                        </h3>
+                        <p data-i18n="activity4_description">
+                            Member of student clubs and volunteer activities.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="languages-box">
+                    <h3 data-i18n="languages_title">Languages</h3>
+                    <p>Arabic · French · English</p>
+                </div>
+
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="section contact-section">
+
+                <div class="section-heading">
+                    <span class="eyebrow">07 / GET IN TOUCH</span>
+                    <h2 data-i18n="contact_title">Let's work together</h2>
+                </div>
+
+                <p data-i18n="contact_description">
+                    Have a project or an opportunity in mind?
+                    Feel free to get in touch.
+                </p>
+
+                <a href="mailto:rakia.guefrachiii@gmail.com"
+                   class="btn btn-primary">
+                    rakia.guefrachiii@gmail.com
+                </a>
+
+                <a href="https://www.linkedin.com/in/guefrachi-rakia-4b0b69175/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contact-link">
+                    LinkedIn ↗
+                </a>
+
+            </section>
+
+            <footer class="footer">
+                <p>© <span id="currentYear"></span> Rakia Guefrachi. All rights reserved.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
